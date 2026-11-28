@@ -208,7 +208,7 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 |---|---|---|
 | **Coursera** | Professional certificates and university-accredited degree courses. | [40% off first year of Coursera Plus annual ($239/yr vs. $399), through Nov 30.](https://coursera.pxf.io/EaYa0n) |
 | **Udemy** | Massive marketplace for tech, business, and development courses. | [Up to 85% off Udemy courses](https://trk.udemy.com/homepage) |
-| **Domestika** | Curated practical courses for designers, illustrators, and creatives. | [*Deal TBA*](https://domestika.sjv.io/eKxENX) |
+| **Domestika** | Curated practical courses for designers, illustrators, and creatives. | [Domestika Plus annual for 49,99€ and discounted courses](https://domestika.sjv.io/eKxENX) |
 | **LearnWorlds** | Platform to create, market, and sell online courses easily. | [Up to 39% off first year on Pro Trainer, Learning Center & Learning Center + Mobile (annual billing), ends Nov 27](https://get.learnworlds.com/coupon) |
 | **VibeShield** | Read-only 6-phase pre-launch security scanner (116 checks) for AI-built & modern web apps (Next.js, Vercel, Lovable, Bolt, Cursor, Supabase): detects JS bundle secret leaks, missing security headers, weak CSP & Supabase RLS gaps with zero signup. | [78% OFF one-time ($9 → $2) · 83% OFF 3-App Suite ($29 → $5), auto-applied](https://vibe-checker.appwrite.network/) |
 
